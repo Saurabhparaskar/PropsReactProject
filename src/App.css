@@ -1,0 +1,7 @@
+.Card-container{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 4 cards horizontally */
+  gap: 20px;
+  padding: 20px;
+    justify-items: center;
+}
